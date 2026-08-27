@@ -1,0 +1,38 @@
+# SQL Server data files - never commit actual database files
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.trn
+
+# SSMS / Visual Studio user-specific settings (can contain local paths, connection info)
+*.ssmssqlproj.user
+*.sqlproj.user
+*.dtproj.user
+*.suo
+*.user
+
+# SQL Server Data Tools / Database project build output
+bin/
+obj/
+Debug/
+Release/
+
+# Connection strings / secrets - double check before committing anything named like this
+*.config
+*secret*
+*credentials*
+*connectionstring*
+appsettings.json
+appsettings.*.json
+!appsettings.example.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE junk
+.vs/
+.vscode/
+*.swp
